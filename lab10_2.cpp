@@ -2,6 +2,17 @@
 using namespace std;
 
 //Write the function printO() here
+void printO(int l,int t){
+    if(l<=0 || t<=0){
+        cout << "Invalid input";
+    }
+    for(int i=0;i<l;i++){
+        for(int j=0;j<t;j++){
+            cout << "O";
+        }
+        cout << "\n";
+    }
+}
 
 int main(){
 	
